@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gayathri — Personal Website</title>
+  <style>
+    :root{
+      --ink:#2b2b2b;
+      --paper:#faf7f0;
+      --accent:#7a5c3e;
+      --line:#d8cfc0;
+    }
+    body{
+      font-family: Georgia, 'Times New Roman', serif;
+      background:var(--paper);
+      color:var(--ink);
+      max-width:800px;
+      margin:0 auto;
+      padding:0 20px 60px;
+      line-height:1.6;
+    }
+    header{
+      text-align:center;
+      padding:40px 0 20px;
+    }
+    header img{
+      width:140px;
+      height:140px;
+      border-radius:50%;
+      object-fit:cover;
+      border:4px solid var(--accent);
+    }
+    h1{margin:15px 0 5px; font-size:2.2em;}
+    h2{color:var(--accent); border-bottom:2px solid var(--line); padding-bottom:6px;}
+
+    /* Navigation bar */
+    nav{
+      background:var(--accent);
+      border-radius:8px;
+      margin:20px 0;
+    }
+    nav ul{
+      list-style:none;
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      margin:0;
+      padding:12px 0;
+    }
+    nav ul li{margin:0 15px;}
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      font-family:Verdana, sans-serif;
+      font-size:0.95em;
+      letter-spacing:0.5px;
+    }
+    nav a:hover{text-decoration:underline;}
+
+    section{padding:25px 0;}
+    hr{border:none; border-top:1px dashed var(--line); margin:30px 0;}
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:15px;
+    }
+    table, th, td{border:1px solid var(--line);}
+    th, td{padding:10px 14px; text-align:left;}
+    th{background:#efe7d8;}
+
+    form label{display:block; margin-top:12px; font-weight:bold;}
+    form input, form textarea{
+      width:100%;
+      padding:8px;
+      margin-top:4px;
+      border:1px solid var(--line);
+      border-radius:4px;
+      font-family:inherit;
+      box-sizing:border-box;
+    }
+    form button{
+      margin-top:16px;
+      padding:10px 20px;
+      background:var(--accent);
+      color:#fff;
+      border:none;
+      border-radius:4px;
+      cursor:pointer;
+    }
+
+    ul.hobbies li{margin-bottom:6px;}
+    footer{text-align:center; color:#8a8a8a; font-size:0.85em; margin-top:30px;}
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER: Name and photo using headings and image tag ===== -->
+  <header>
+    <img src="profile.jpg.jpeg" alt="Photo of Gayathri">
+    <h1>Gayathri</h1>
+    <p>Web Developer &amp; Computer Science Student</p>
+  </header>
+
+  <!-- ===== NAVIGATION BAR: links using internal anchors ===== -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== BIO: short bio with special characters ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! I&rsquo;im Gayathri &ndash; a final&#8209;year MCA student passionate about
+      building things for the web. I love turning &ldquo;what if&rdquo; ideas into
+      working code, and I believe good design &amp; clean code go hand&#8209;in&#8209;hand.
+      Fun fact: 1&nbsp;cup of coffee &#8776; 1 productive coding session &#9749;.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- ===== TABLE: academic background ===== -->
+  <section id="education">
+    <h2>Academic Background</h2>
+    <table>
+      <tr>
+        <th>Year</th>
+        <th>Qualification</th>
+        <th>Institution</th>
+        <th>Score</th>
+      </tr>
+      <tr>
+        <td>2026 &ndash; Present</td>
+        <td>MCA, Computer Applications</td>
+        <td>Bharathiyar University</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <td>2022</td>
+        <td>Higher Secondary (12th)</td>
+        <td>St.Mary's Girls Hr. Sec school </td>
+        <td>86%</td>
+      </tr>
+      <tr>
+        <td>2019</td>
+        <td>Secondary (10th)</td>
+        <td>St.Mary's Girls Hr. Sec school</td>
+        <td> 76% </td>  
+     </tr>
+    </table>
+  </section>
+
+  <hr>
+
+  <!-- ===== LIST: hobbies ===== -->
+  <section id="hobbies">
+    <h2>Hobbies</h2>
+    <ul class="hobbies">
+      <li>creating UI Designs </li>
+      <li>Playing fotball</li>
+      <li>Watching MovieS</li>
+      <li>Contributing to open-source projects</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- ===== FORM: for visitors to contact ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="#" method="post">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Say hello..."></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Gayathri . Built with HTML for Lab Exercise 1.</p>
+  </footer>
+
+</body>
+</html>
